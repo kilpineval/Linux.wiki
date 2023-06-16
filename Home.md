@@ -1,1 +1,2 @@
-Welcome to the Linux wiki!
+-mam <manual>
+-foo <insert mame file here>
